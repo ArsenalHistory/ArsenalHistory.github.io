@@ -2,7 +2,7 @@ const axios = require('axios');
 const cheerio = require('cheerio');
 const fs = require('fs');
 
-async function generateFixtures(startYear = 2024, endYear = 2025) {
+async function generateFixtures(startYear = 2025, endYear = 2026) {
     //const resultsUrl = 'https://www.arsenal.com/results?field_arsenal_team_target_id=1&field_competition_target_id=All&field_home_away_or_neutral_value=All&field_season_target_id=9584&revision_information=';
     const resultsUrl = 'https://www.arsenal.com/results?field_arsenal_team_target_id=1';
     const fixturesUrl = 'https://www.arsenal.com/fixtures?field_arsenal_team_target_id=1';
